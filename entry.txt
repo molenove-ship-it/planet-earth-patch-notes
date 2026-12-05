@@ -1,0 +1,1 @@
+Fixed a bug where the tide rolled in while users were still on the beach; the ocean will now show a confirmation dialog before rising.
